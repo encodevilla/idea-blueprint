@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>High-Fidelity Mockups - [Your Idea Name]</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',     // Customize your primary color
+                        secondary: '#8b5cf6',   // Customize your secondary color
+                        accent: '#10b981',      // Customize your accent color
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Header -->
+    <div class="bg-white border-b sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div>
+                    <h1 class="text-2xl font-bold text-gray-800">[Your Idea Name] - Mockups</h1>
+                    <p class="text-sm text-gray-500">High-fidelity designs</p>
+                </div>
+                <div class="text-sm text-gray-500">Last Updated: [Date]</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto p-8">
+
+        <!-- Color Palette Reference -->
+        <div class="bg-white p-6 rounded-lg shadow mb-8">
+            <h2 class="text-xl font-bold mb-4">Color Palette</h2>
+            <div class="grid grid-cols-5 gap-4">
+                <div>
+                    <div class="h-20 bg-primary rounded mb-2"></div>
+                    <p class="text-xs font-mono">Primary</p>
+                </div>
+                <div>
+                    <div class="h-20 bg-secondary rounded mb-2"></div>
+                    <p class="text-xs font-mono">Secondary</p>
+                </div>
+                <div>
+                    <div class="h-20 bg-accent rounded mb-2"></div>
+                    <p class="text-xs font-mono">Accent</p>
+                </div>
+                <div>
+                    <div class="h-20 bg-gray-800 rounded mb-2"></div>
+                    <p class="text-xs font-mono">Text Dark</p>
+                </div>
+                <div>
+                    <div class="h-20 bg-gray-100 rounded border mb-2"></div>
+                    <p class="text-xs font-mono">Background</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mockup 1: Landing Page / Dashboard -->
+        <div class="bg-white rounded-lg shadow mb-12 overflow-hidden">
+            <div class="bg-gradient-to-r from-primary to-secondary text-white p-4">
+                <h2 class="text-xl font-bold">Screen 1: Landing Page / Dashboard</h2>
+            </div>
+
+            <div class="p-0">
+                <!-- Navigation -->
+                <nav class="bg-white border-b px-6 py-4">
+                    <div class="flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold">
+                                L
+                            </div>
+                            <span class="text-xl font-bold text-gray-800">Logo</span>
+                        </div>
+                        <div class="flex gap-6 items-center">
+                            <a href="#" class="text-gray-600 hover:text-primary">Features</a>
+                            <a href="#" class="text-gray-600 hover:text-primary">Pricing</a>
+                            <a href="#" class="text-gray-600 hover:text-primary">About</a>
+                            <button class="bg-primary text-white px-6 py-2 rounded-lg hover:bg-blue-600 transition">
+                                Get Started
+                            </button>
+                        </div>
+                    </div>
+                </nav>
+
+                <!-- Hero Section -->
+                <div class="bg-gradient-to-br from-primary/10 to-secondary/10 px-6 py-20">
+                    <div class="max-w-4xl mx-auto text-center">
+                        <h1 class="text-5xl font-bold text-gray-900 mb-6">
+                            Your Main Headline Goes Here
+                        </h1>
+                        <p class="text-xl text-gray-600 mb-8">
+                            A compelling subheading that explains the value proposition and what makes your product special.
+                        </p>
+                        <div class="flex gap-4 justify-center">
+                            <button class="bg-primary text-white px-8 py-4 rounded-lg font-semibold hover:bg-blue-600 transition shadow-lg">
+                                Primary Action
+                            </button>
+                            <button class="bg-white text-primary px-8 py-4 rounded-lg font-semibold hover:bg-gray-50 transition border-2 border-primary">
+                                Secondary Action
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Features Grid -->
+                <div class="px-6 py-16 bg-white">
+                    <div class="max-w-6xl mx-auto">
+                        <h2 class="text-3xl font-bold text-center mb-12">Key Features</h2>
+                        <div class="grid md:grid-cols-3 gap-8">
+                            <div class="text-center p-6">
+                                <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                                    <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                                    </svg>
+                                </div>
+                                <h3 class="text-xl font-semibold mb-2">Feature Name</h3>
+                                <p class="text-gray-600">Brief description of what this feature does and the value it provides to users.</p>
+                            </div>
+                            <div class="text-center p-6">
+                                <div class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                                    <svg class="w-8 h-8 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path>
+                                    </svg>
+                                </div>
+                                <h3 class="text-xl font-semibold mb-2">Feature Name</h3>
+                                <p class="text-gray-600">Brief description of what this feature does and the value it provides to users.</p>
+                            </div>
+                            <div class="text-center p-6">
+                                <div class="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                                    <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                                    </svg>
+                                </div>
+                                <h3 class="text-xl font-semibold mb-2">Feature Name</h3>
+                                <p class="text-gray-600">Brief description of what this feature does and the value it provides to users.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer -->
+                <footer class="bg-gray-900 text-gray-300 px-6 py-12">
+                    <div class="max-w-6xl mx-auto grid md:grid-cols-4 gap-8">
+                        <div>
+                            <h4 class="text-white font-bold mb-4">Product</h4>
+                            <ul class="space-y-2">
+                                <li><a href="#" class="hover:text-white">Features</a></li>
+                                <li><a href="#" class="hover:text-white">Pricing</a></li>
+                                <li><a href="#" class="hover:text-white">FAQ</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-bold mb-4">Company</h4>
+                            <ul class="space-y-2">
+                                <li><a href="#" class="hover:text-white">About</a></li>
+                                <li><a href="#" class="hover:text-white">Blog</a></li>
+                                <li><a href="#" class="hover:text-white">Careers</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-bold mb-4">Support</h4>
+                            <ul class="space-y-2">
+                                <li><a href="#" class="hover:text-white">Help Center</a></li>
+                                <li><a href="#" class="hover:text-white">Contact</a></li>
+                                <li><a href="#" class="hover:text-white">Status</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-bold mb-4">Legal</h4>
+                            <ul class="space-y-2">
+                                <li><a href="#" class="hover:text-white">Privacy</a></li>
+                                <li><a href="#" class="hover:text-white">Terms</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="max-w-6xl mx-auto mt-8 pt-8 border-t border-gray-800 text-center text-sm">
+                        © 2025 [Your Company]. All rights reserved.
+                    </div>
+                </footer>
+            </div>
+
+            <div class="bg-gray-50 p-4 border-t">
+                <p class="text-sm text-gray-600"><strong>Notes:</strong> Add design notes, interaction details, and responsive behavior notes here.</p>
+            </div>
+        </div>
+
+        <!-- Additional Mockups -->
+        <div class="bg-white rounded-lg shadow mb-12 overflow-hidden">
+            <div class="bg-gradient-to-r from-secondary to-primary text-white p-4">
+                <h2 class="text-xl font-bold">Screen 2: [Add Your Screen Name]</h2>
+            </div>
+            <div class="p-8 text-center text-gray-500">
+                <p>Create your high-fidelity mockup here using the color palette and Tailwind CSS</p>
+                <p class="text-sm mt-2">Reference components.html for reusable UI elements</p>
+            </div>
+            <div class="bg-gray-50 p-4 border-t">
+                <p class="text-sm text-gray-600"><strong>Notes:</strong> Add notes here.</p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

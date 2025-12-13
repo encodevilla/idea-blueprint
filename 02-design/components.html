@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Component Library - [Your Idea Name]</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#8b5cf6',
+                        accent: '#10b981',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 p-8">
+
+    <div class="max-w-7xl mx-auto">
+        <h1 class="text-4xl font-bold mb-2">UI Component Library</h1>
+        <p class="text-gray-600 mb-8">Reusable components for [Your Idea Name]</p>
+
+        <!-- Buttons -->
+        <section class="bg-white p-8 rounded-lg shadow mb-8">
+            <h2 class="text-2xl font-bold mb-6 border-b pb-2">Buttons</h2>
+
+            <div class="space-y-6">
+                <!-- Primary Buttons -->
+                <div>
+                    <h3 class="font-semibold mb-3">Primary Buttons</h3>
+                    <div class="flex gap-4 items-center flex-wrap">
+                        <button class="bg-primary text-white px-6 py-2 rounded-lg hover:bg-blue-600 transition">
+                            Default
+                        </button>
+                        <button class="bg-primary text-white px-6 py-2 rounded-lg hover:bg-blue-600 transition shadow-lg">
+                            With Shadow
+                        </button>
+                        <button class="bg-primary text-white px-6 py-3 rounded-lg hover:bg-blue-600 transition text-lg">
+                            Large
+                        </button>
+                        <button class="bg-primary text-white px-4 py-1 rounded-lg hover:bg-blue-600 transition text-sm">
+                            Small
+                        </button>
+                        <button class="bg-primary text-white px-6 py-2 rounded-lg opacity-50 cursor-not-allowed" disabled>
+                            Disabled
+                        </button>
+                    </div>
+                    <div class="mt-3 bg-gray-50 p-3 rounded text-sm font-mono text-gray-700">
+                        &lt;button class="bg-primary text-white px-6 py-2 rounded-lg hover:bg-blue-600 transition"&gt;Default&lt;/button&gt;
+                    </div>
+                </div>
+
+                <!-- Secondary Buttons -->
+                <div>
+                    <h3 class="font-semibold mb-3">Secondary Buttons</h3>
+                    <div class="flex gap-4 items-center flex-wrap">
+                        <button class="bg-white text-primary px-6 py-2 rounded-lg border-2 border-primary hover:bg-primary hover:text-white transition">
+                            Outline
+                        </button>
+                        <button class="bg-gray-200 text-gray-800 px-6 py-2 rounded-lg hover:bg-gray-300 transition">
+                            Ghost
+                        </button>
+                        <button class="text-primary px-6 py-2 hover:underline">
+                            Link Button
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Danger Buttons -->
+                <div>
+                    <h3 class="font-semibold mb-3">Danger/Delete Buttons</h3>
+                    <div class="flex gap-4 items-center flex-wrap">
+                        <button class="bg-red-600 text-white px-6 py-2 rounded-lg hover:bg-red-700 transition">
+                            Delete
+                        </button>
+                        <button class="bg-white text-red-600 px-6 py-2 rounded-lg border-2 border-red-600 hover:bg-red-600 hover:text-white transition">
+                            Cancel
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Form Inputs -->
+        <section class="bg-white p-8 rounded-lg shadow mb-8">
+            <h2 class="text-2xl font-bold mb-6 border-b pb-2">Form Inputs</h2>
+
+            <div class="space-y-6 max-w-md">
+                <!-- Text Input -->
+                <div>
+                    <label class="block text-sm font-semibold mb-2">Text Input</label>
+                    <input type="text" placeholder="Enter text..." class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent">
+                    <div class="mt-3 bg-gray-50 p-3 rounded text-sm font-mono text-gray-700">
+                        &lt;input type="text" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"&gt;
+                    </div>
+                </div>
+
+                <!-- Email Input -->
+                <div>
+                    <label class="block text-sm font-semibold mb-2">Email Input</label>
+                    <input type="email" placeholder="you@example.com" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent">
+                </div>
+
+                <!-- Password Input -->
+                <div>
+                    <label class="block text-sm font-semibold mb-2">Password Input</label>
+                    <input type="password" placeholder="Enter password" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent">
+                </div>
+
+                <!-- Textarea -->
+                <div>
+                    <label class="block text-sm font-semibold mb-2">Textarea</label>
+                    <textarea rows="4" placeholder="Enter message..." class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent"></textarea>
+                </div>
+
+                <!-- Select Dropdown -->
+                <div>
+                    <label class="block text-sm font-semibold mb-2">Select Dropdown</label>
+                    <select class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent">
+                        <option>Choose an option...</option>
+                        <option>Option 1</option>
+                        <option>Option 2</option>
+                        <option>Option 3</option>
+                    </select>
+                </div>
+
+                <!-- Checkbox -->
+                <div>
+                    <label class="flex items-center gap-2 cursor-pointer">
+                        <input type="checkbox" class="w-5 h-5 text-primary border-gray-300 rounded focus:ring-primary">
+                        <span class="text-sm">I agree to the terms and conditions</span>
+                    </label>
+                </div>
+
+                <!-- Radio Buttons -->
+                <div>
+                    <label class="block text-sm font-semibold mb-2">Radio Buttons</label>
+                    <div class="space-y-2">
+                        <label class="flex items-center gap-2 cursor-pointer">
+                            <input type="radio" name="option" class="w-4 h-4 text-primary border-gray-300 focus:ring-primary">
+                            <span class="text-sm">Option 1</span>
+                        </label>
+                        <label class="flex items-center gap-2 cursor-pointer">
+                            <input type="radio" name="option" class="w-4 h-4 text-primary border-gray-300 focus:ring-primary">
+                            <span class="text-sm">Option 2</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cards -->
+        <section class="bg-white p-8 rounded-lg shadow mb-8">
+            <h2 class="text-2xl font-bold mb-6 border-b pb-2">Cards</h2>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- Basic Card -->
+                <div class="border border-gray-200 rounded-lg p-6">
+                    <h3 class="text-xl font-semibold mb-2">Basic Card</h3>
+                    <p class="text-gray-600 mb-4">This is a simple card with a title, description, and action button.</p>
+                    <button class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-blue-600 transition text-sm">
+                        Learn More
+                    </button>
+                </div>
+
+                <!-- Card with Image -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <div class="h-40 bg-gradient-to-br from-primary to-secondary"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Card with Image</h3>
+                        <p class="text-gray-600 mb-4">Features an image header with content below.</p>
+                        <button class="text-primary hover:underline text-sm">Read more →</button>
+                    </div>
+                </div>
+
+                <!-- Card with Shadow -->
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-semibold mb-2">Card with Shadow</h3>
+                    <p class="text-gray-600">This card has an elevated shadow effect.</p>
+                </div>
+
+                <!-- Card with Border -->
+                <div class="border-2 border-primary rounded-lg p-6 bg-primary/5">
+                    <h3 class="text-xl font-semibold mb-2">Highlighted Card</h3>
+                    <p class="text-gray-600">This card stands out with a colored border.</p>
+                </div>
+            </div>
+
+            <div class="mt-6 bg-gray-50 p-3 rounded text-sm font-mono text-gray-700">
+                &lt;div class="border border-gray-200 rounded-lg p-6"&gt;...&lt;/div&gt;
+            </div>
+        </section>
+
+        <!-- Alerts / Notifications -->
+        <section class="bg-white p-8 rounded-lg shadow mb-8">
+            <h2 class="text-2xl font-bold mb-6 border-b pb-2">Alerts & Notifications</h2>
+
+            <div class="space-y-4">
+                <!-- Success Alert -->
+                <div class="bg-green-50 border-l-4 border-green-500 p-4 rounded">
+                    <div class="flex items-start">
+                        <svg class="w-6 h-6 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        <div>
+                            <h4 class="font-semibold text-green-800">Success!</h4>
+                            <p class="text-green-700 text-sm">Your action was completed successfully.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Error Alert -->
+                <div class="bg-red-50 border-l-4 border-red-500 p-4 rounded">
+                    <div class="flex items-start">
+                        <svg class="w-6 h-6 text-red-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        <div>
+                            <h4 class="font-semibold text-red-800">Error!</h4>
+                            <p class="text-red-700 text-sm">Something went wrong. Please try again.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Warning Alert -->
+                <div class="bg-yellow-50 border-l-4 border-yellow-500 p-4 rounded">
+                    <div class="flex items-start">
+                        <svg class="w-6 h-6 text-yellow-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
+                        </svg>
+                        <div>
+                            <h4 class="font-semibold text-yellow-800">Warning!</h4>
+                            <p class="text-yellow-700 text-sm">This action cannot be undone.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Info Alert -->
+                <div class="bg-blue-50 border-l-4 border-blue-500 p-4 rounded">
+                    <div class="flex items-start">
+                        <svg class="w-6 h-6 text-blue-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        <div>
+                            <h4 class="font-semibold text-blue-800">Info</h4>
+                            <p class="text-blue-700 text-sm">Here's some helpful information you should know.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modals (Static Example) -->
+        <section class="bg-white p-8 rounded-lg shadow mb-8">
+            <h2 class="text-2xl font-bold mb-6 border-b pb-2">Modal Example (Static)</h2>
+
+            <div class="bg-gray-100 p-8 rounded-lg">
+                <div class="max-w-md mx-auto bg-white rounded-lg shadow-xl">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-semibold">Modal Title</h3>
+                            <button class="text-gray-400 hover:text-gray-600">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        <p class="text-gray-600 mb-6">This is the modal content. You can put any information here.</p>
+                        <div class="flex gap-3 justify-end">
+                            <button class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50">Cancel</button>
+                            <button class="px-4 py-2 bg-primary text-white rounded-lg hover:bg-blue-600">Confirm</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Navigation -->
+        <section class="bg-white p-8 rounded-lg shadow mb-8">
+            <h2 class="text-2xl font-bold mb-6 border-b pb-2">Navigation Bar</h2>
+
+            <nav class="bg-white border border-gray-200 rounded-lg px-6 py-4">
+                <div class="flex justify-between items-center">
+                    <div class="flex items-center gap-2">
+                        <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold">L</div>
+                        <span class="text-xl font-bold">Logo</span>
+                    </div>
+                    <div class="flex gap-6 items-center">
+                        <a href="#" class="text-gray-600 hover:text-primary transition">Home</a>
+                        <a href="#" class="text-gray-600 hover:text-primary transition">Features</a>
+                        <a href="#" class="text-gray-600 hover:text-primary transition">Pricing</a>
+                        <button class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-blue-600 transition">
+                            Sign Up
+                        </button>
+                    </div>
+                </div>
+            </nav>
+        </section>
+
+        <!-- Badges -->
+        <section class="bg-white p-8 rounded-lg shadow mb-8">
+            <h2 class="text-2xl font-bold mb-6 border-b pb-2">Badges</h2>
+
+            <div class="flex gap-3 flex-wrap">
+                <span class="bg-primary text-white px-3 py-1 rounded-full text-sm">Primary</span>
+                <span class="bg-secondary text-white px-3 py-1 rounded-full text-sm">Secondary</span>
+                <span class="bg-accent text-white px-3 py-1 rounded-full text-sm">Success</span>
+                <span class="bg-red-500 text-white px-3 py-1 rounded-full text-sm">Danger</span>
+                <span class="bg-gray-200 text-gray-800 px-3 py-1 rounded-full text-sm">Neutral</span>
+                <span class="border border-primary text-primary px-3 py-1 rounded-full text-sm">Outline</span>
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>

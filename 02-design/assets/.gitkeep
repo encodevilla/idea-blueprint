@@ -1,0 +1,11 @@
+# This folder is for design assets
+
+Place your design assets here:
+- Screenshots
+- Icons
+- Logos
+- Diagrams
+- Mockup images
+- Design exports
+
+The .gitkeep file ensures this directory is tracked by git even when empty.
