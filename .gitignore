@@ -1,44 +1,114 @@
 # Idea Starter Repository - .gitignore
+# Laravel + Livewire + Filament
 
-# Environment variables
+# ======================
+# Laravel Specific
+# ======================
+
+# Environment & Secrets
 .env
+.env.backup
 .env.local
 .env.production
 .env.staging
 
+# Dependencies
+/node_modules
+/vendor
+
+# Laravel Generated Files
+/public/hot
+/public/storage
+/storage/*.key
+
+# Laravel Caches
+/bootstrap/cache/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+auth.json
+
+# Laravel Logs
+/storage/logs/*
+*.log
+
+# Livewire
+/storage/livewire-tmp/*
+
+# Build Assets (Vite)
+/public/build
+/public/css
+/public/js
+/public/mix-manifest.json
+
+# ======================
+# IDE & Editors
+# ======================
+
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+_ide_helper.php
+_ide_helper_models.php
+.phpstorm.meta.php
+
+# ======================
 # OS Files
+# ======================
+
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
 *.swp
 *.swo
 *~
 
-# Editor directories
-.vscode/
-.idea/
-*.sublime-project
-*.sublime-workspace
+# ======================
+# Node & NPM
+# ======================
 
-# Temporary files
-*.log
-*.tmp
-.cache/
-
-# Node modules (if you add any tooling later)
 node_modules/
 npm-debug.log
 yarn-error.log
+yarn-debug.log
+.pnpm-debug.log
 
-# Build outputs (if you add build processes)
-dist/
-build/
-.next/
-out/
+# ======================
+# Testing
+# ======================
 
-# Personal notes (add your own notes without committing them)
+.phpunit.cache
+coverage/
+.phpunit.result.cache
+
+# ======================
+# Personal Notes
+# ======================
+
 NOTES.md
 TODO.txt
 scratch/
+_temp/
 
-# Keep these in git
-!02-design/assets/.gitkeep
+# ======================
+# Keep These in Git
+# ======================
+
+!_docs/02-design/assets/.gitkeep
+!storage/app/.gitignore
+!storage/app/public/.gitignore
+!storage/framework/.gitignore
+!storage/framework/cache/.gitignore
+!storage/framework/sessions/.gitignore
+!storage/framework/testing/.gitignore
+!storage/framework/views/.gitignore
+!storage/logs/.gitignore
